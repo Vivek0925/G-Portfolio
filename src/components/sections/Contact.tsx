@@ -9,7 +9,7 @@ const socials = [
   },
   {
     label: "Instagram",
-    value: "@vivek.designs",
+    value: "notvivek1",
     href: "https://instagram.com",
   },
   {

@@ -15,7 +15,7 @@ export default function Hero() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: "url('/hero/cover3.gif')",
+          backgroundImage: "url('/hero/cover1.gif')",
         }}
       />
 

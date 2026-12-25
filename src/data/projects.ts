@@ -68,10 +68,10 @@ export const graphicWork: Project[] = [
   },
     {
     id: "g4",
-    title: "Debate Competition",
-    category: "Event Creative",
+    title: "Lotus biscoff",
+    category: "Cafe Creative",
     tag: "Promotion",
-    image: "/graphics/debate.png",
+    image: "/graphics/cafe.png",
     year: "2025",
   },
   {
@@ -90,7 +90,7 @@ export const videoWork: Project[] = [
     title: "Instagram Reel Edit",
     category: "Short Form Content",
     tag: "Reel",
-    image: "/videos/reel1.jpg",
+    image: "/videos/reel1.mp4",
     year: "2025",
   },
   {
@@ -98,7 +98,7 @@ export const videoWork: Project[] = [
     title: "Cinematic Edit",
     category: "Video Editing",
     tag: "Motion",
-    image: "/videos/edit1.jpg",
+    image: "/videos/reel2.mp4",
     year: "2025",
   },
 ];
